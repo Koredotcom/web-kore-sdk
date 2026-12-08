@@ -995,7 +995,7 @@ AgentDesktop = function (uuId, aResponse) {
             const messageToBot = {};
             messageToBot["event"] = "event";
             messageToBot["message"] = {
-                "body": payload,
+                "body": JSON.stringify(payload),
                 "type": ""
             }
 
