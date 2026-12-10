@@ -995,7 +995,7 @@ AgentDesktop = function (uuId, aResponse) {
             const messageToBot = {};
             messageToBot["event"] = "event";
             messageToBot["message"] = {
-                "body": me.config?.hostBotOptions?.isPIIEnabled === true ? JSON.stringify(payload) : payload,
+                "body": me.config?.cobrowseV2 === true ? JSON.stringify(payload) : payload,
                 "type": ""
             }
 
