@@ -1,3 +1,7 @@
+### 11.31.0
+* Release Dec 05, 2026
+* Stable release
+
 ### 11.30.1
 * Release Nov 14, 2026
 * Bug fixes
