@@ -52,6 +52,7 @@ botOptions.webSocketConfig = {
 // };
 
 botOptions.secureChannel = ''; // add public key and signing key for secure duplex communication. Please refer docs for more info
+
 chatConfig = {
     mockMode:{
         enable:false

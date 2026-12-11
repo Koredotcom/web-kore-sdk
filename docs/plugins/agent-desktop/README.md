@@ -89,8 +89,6 @@ chatWindowInstance.installPlugin(new AgentDesktopPlugin({
 }));
 ```
 
-When this option is missing or `false`, the SDK preserves the existing object payload. Other SDK events and CoBrowse actions are unchanged.
-
 When the SDK is embedded in an iframe, include the fullscreen permission:
 
 ```html
