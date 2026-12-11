@@ -77,6 +77,18 @@ chatWindowInstance.installPlugin(new AgentDesktopPlugin({
 }));
 ```
 
+### Additional config for PII-enabled apps/accounts
+
+`cobrowseV2` is disabled by default. 
+PII enabled accounts should pass this flag as `true` (enable)
+When enabled, the SDK sends the CoBrowse rejection body as a JSON string so it can pass through PII tokenization. 
+
+```js
+chatWindowInstance.installPlugin(new AgentDesktopPlugin({
+  cobrowseV2: true
+}));
+```
+
 When the SDK is embedded in an iframe, include the fullscreen permission:
 
 ```html

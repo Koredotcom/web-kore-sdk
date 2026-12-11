@@ -21,11 +21,13 @@ class AgentDesktopPlugin {
     cobrowseSession: any;
     clickToCallEnabled: boolean = false;
     enableFullScreenVideoCall = false;
+    cobrowseV2 = false;
 
     constructor(config?: any) {
         // Only a literal boolean true enables native full-window expansion.
         // Missing and invalid values retain the existing widget-bound behavior.
         this.enableFullScreenVideoCall = config?.enableFullScreenVideoCall === true;
+        this.cobrowseV2 = config?.cobrowseV2 === true;
         this.config = {
             ...this.config,
             ...config,
@@ -48,7 +50,7 @@ class AgentDesktopPlugin {
                 this.agentDesktopInfo = new AgentDesktopPluginScript(this.config);
                 // Connecting cobrowse session with the user data
                 this.authInfo = response;
-                this.cobrowseSession = new AgentDesktopPluginScript({ ...response, excludeRTM: true, isVoiceCobrowseSession: true, hostBotOptions: this.config?.hostInstance?.config?.botOptions || {} });               
+                this.cobrowseSession = new AgentDesktopPluginScript({ ...response, excludeRTM: true, isVoiceCobrowseSession: true, hostBotOptions: this.config?.hostInstance?.config?.botOptions || {}, cobrowseV2: this.cobrowseV2 });
                 
                 // disable click to call button until sbc details are received
                 this.agentDesktopInfo.disableClickToCallButton();
