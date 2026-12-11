@@ -77,9 +77,11 @@ chatWindowInstance.installPlugin(new AgentDesktopPlugin({
 }));
 ```
 
-### CoBrowse rejection payload for PII-enabled accounts
+### Additional config for PII-enabled apps/accounts
 
-`cobrowseV2` is disabled by default. When enabled, the SDK sends the CoBrowse rejection body as a JSON string so it can pass through PII tokenization. KoreAgentAssist restores the rejection to an object before emitting the existing event to Agent Console. Enable this option only after the KoreAgentAssist parser is deployed for the account.
+`cobrowseV2` is disabled by default. 
+PII enabled accounts should pass this flag as `true` (enable)
+When enabled, the SDK sends the CoBrowse rejection body as a JSON string so it can pass through PII tokenization. 
 
 ```js
 chatWindowInstance.installPlugin(new AgentDesktopPlugin({
