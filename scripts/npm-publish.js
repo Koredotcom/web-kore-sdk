@@ -85,7 +85,7 @@ function publish(packageJSON){
     } 
 }
 function runPublish(){
-    execSync('cd '+TEMP_DIR+' && npm publish --tag legacy-v2 --access public');
+    execSync('cd '+TEMP_DIR+' && npm publish --tag no-voice-support --access public');
 }
 function takeConfirmation(successCB, failureCB) {
     const rl = readline.createInterface({
